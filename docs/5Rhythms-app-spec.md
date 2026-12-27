@@ -1,8 +1,8 @@
-# 5Rhythms app spec — 5Rhythms Wave
+# Dance Wave app spec
 
 > **Public copy.** The master copy of this spec is kept in John's Claude project; this copy is made by `build/public_docs.py` from the common core and the web app's docs.
 
-Version 11.22 · 25 December 2026. The core of the spec and its master copy, kept in the 5Rhythms project's library: what the apps share. Each app has its own spec beside it, with its reference docs: the web app's in `web-app/`, the other app's in its own folder (in the library only, never in the public copy). A public copy of the core and the web app's docs is in the web app's repository, `docs/` ("Editing this doc": the public copy). What changed when: "Version history", at the end.
+Version 11.23 · 27 December 2026. The core of the spec and its master copy, kept in John's Claude project's library: what the apps share. Each app has its own spec beside it, with its reference docs: the web app's in `web-app/`, the other app's in its own folder (in the library only, never in the public copy). A public copy of the core and the web app's docs is in the web app's repository, `docs/` ("Editing this doc": the public copy). What changed when: "Version history", at the end.
 
 | Part | Who reads it | What it holds |
 |---|---|---|
@@ -24,7 +24,7 @@ Each fact lives in one place; elsewhere its section is named in quotes ("Plan fi
 - **Long chats.** Finish one job before starting the next. When replies slow down or start to forget, say **wrap up**: Claude saves everything, writes a short wrap-up note to the library (`claude/wrap-up-<date>.md`) and gives you a one-line prompt. Paste it into a new chat in this project, for example `Continue from the wrap-up. Read claude/wrap-up-2026-12-01.md and the spec.` After a compaction, check that the first reply says what is done, what is not and what is waiting on you, and say so if it doesn't match what you remember ("Wrap-ups, long chats and compaction").
 - **Songs Claude can't find on Spotify.** If a song it wants is restricted, missing or won't play, Claude stops and asks you to search for it, with every missing song in one list so you are asked once. Send back the track links (or say "none"). Claude uses what you send for that wave only: it doesn't take your finds as a taste for those tracks, artists or styles unless you say so ("Every thread": songs Spotify can't find).
 
-**What the apps do.** The 5Rhythms Wave apps show the 5Rhythms wave on Gabrielle Roth's inner Medicine Wheel, with the outer Emotions & Value Wheel's felt-sense and shadow elements around it. Credits, from the centre out: the medicine wheel from Gabrielle Roth, *Maps to Ecstasy* (New World Library, 1989); the felt-sense sensations ring inspired by Kelsey Blackwell, *Decolonizing the Body* (New Harbinger, 2023); the shadow ring from Gabrielle Roth, "Body and Soul", New Dimensions interview with Michael Toms (program 2704, 1998).
+**What the apps do.** The apps show the wave of five rhythms (the web app is Dance Wave, 5Rhythms Wave until v11.23; the other app keeps its own name) on Gabrielle Roth's inner Medicine Wheel, with the outer Emotions & Value Wheel's felt-sense and shadow elements around it. Credits, from the centre out: the medicine wheel from Gabrielle Roth, *Maps to Ecstasy* (New World Library, 1989); the felt-sense sensations ring inspired by Kelsey Blackwell, *Decolonizing the Body* (New Harbinger, 2023); the shadow ring from Gabrielle Roth, "Body and Soul", New Dimensions interview with Michael Toms (program 2704, 1998).
 - **The web app** runs on plan and clock, with taps, in a browser or installed from Chrome: the dance, Rhythm Massage and the Rhythms of Lovemaking, Roth's albums and the wave playlists, with Open in Spotify links ("What the web app is", in `web-app/5Rhythms-web-app-spec.md`).
 - **The other app** has its own spec and reference docs in the library; what it does is there, not here.
 - The apps share the wave playlists ("Plan file"), the wheel, the map and the panels.
@@ -277,6 +277,7 @@ The spec and the web app; the other app's history is in its own spec. Detail liv
 
 | Version | What changed |
 |---|---|
+| v11.23 | Web app: renamed Dance Wave (it was 5Rhythms Wave): the app's name, title, install name, descriptions, welcome, README, plan-file headers and these docs. Kept: the trademark note, the web address, the repository and doc file names, the `5rw:` storage keys. The other app keeps its name |
 | v11.22 | Web app: *Stop The Cavalry* has its Spotify link (John's) |
 | v11.21 | Web app: Christmas Wave as John's Spotify playlist now has it: *Stop The Cavalry* in second place, *O Come, O Come, Emmanuel* out |
 | v11.20 | Web app: Christmas Wave reordered to John's file (songs 1 and 2 swapped, and 6 and 7) |
@@ -290,7 +291,7 @@ The spec and the web app; the other app's history is in its own spec. Detail liv
 | v11.13 | Web app: the playlist Billy Elliot wave 1 in Playlists |
 | v11.12 | Web app: the playlist Night Waltz (*A Little Night Music*, John's Spotify playlist) in Playlists |
 | v11.11 | Web app: the Endless Waves first in Albums, then Initiation, Bones, Tribe: Tsunami and Transitions |
-| v11.10 | Web app: Bones in Albums, after Initiation, with John's rhythms (The Calling a Flowing warm-up, Dolphin Flowing, the rest in 5Rhythms order) |
+| v11.10 | Web app: Bones in Albums, after Initiation, with John's rhythms (The Calling a Flowing warm-up, Dolphin Flowing, the rest in wave order) |
 | v11.9 | Web app: a thin line on the map where each song starts, on albums and playlists; with nothing chosen, the Spotify button opens Roth's *Endless Wave Vol. 1* (voice-over), not *Initiation*; pushed with the public `docs/` (19 Dec) |
 | v11.7–v11.8 | Web app number only (11.8), with the other app's builds; never pushed (the web app went from 11.6 to 11.9) |
 | v11.6.1 | Doc only: the other app's spec (its backlog); web app 11.6.1 (number only, never pushed) |

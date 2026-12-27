@@ -1,4 +1,4 @@
-# 5Rhythms Wave plan. Plain text: open it in Notepad and edit it freely.
+# Dance Wave plan. Plain text: open it in Notepad and edit it freely.
 # Each [song N] block is one song. segments: a lone rhythm (flowing) or time then rhythm,
 # like 0:00 flowing, 2:30 chaos. Rhythms: flowing staccato chaos lyrical stillness.
 

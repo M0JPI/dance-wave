@@ -1,12 +1,12 @@
-# 5Rhythms Wave spec — the web app
+# Dance Wave spec — the web app
 
 > **Public copy.** The master copy of this spec is kept in John's Claude project; this copy is made by `build/public_docs.py` from the common core and the web app's docs.
 
-Version 11.3.1 · 9 December 2026. The web app's spec, kept in the 5Rhythms project's library (`web-app/`) and in the public copy (`docs/web-app/` in its repository). Read the core, `5Rhythms-app-spec.md`, first, all of it: it holds what both apps share (the working rules, the plan file and the planning steps, the version history). Then this doc, and for a web app change its reference doc, `web-app/5Rhythms-ref-web-app.md` (the screen, the modes, the albums and playlists, marks, ☰, storage, installing, the repository and the build). Its history is in the core's "Version history".
+Version 11.23 · 27 December 2026. The web app's spec, kept in John's Claude project's library (`web-app/`) and in the public copy (`docs/web-app/` in its repository). Read the core, `5Rhythms-app-spec.md`, first, all of it: it holds what both apps share (the working rules, the plan file and the planning steps, the version history). Then this doc, and for a web app change its reference doc, `web-app/5Rhythms-ref-web-app.md` (the screen, the modes, the albums and playlists, marks, ☰, storage, installing, the repository and the build). Its history is in the core's "Version history".
 
 ## What the web app is
 
-A web app at https://m0jpi.github.io/5rhythms-wave/, installable from Chrome, built from John's public repository `M0JPI/5rhythms-wave`. A browser can't hear Spotify, so it runs on **plan and clock, taps**: start a plan's first song in Spotify and tap ▶ together, and ♪⏭ or the song list puts the wave back with the music. It has the wheel, map, panels and modes (the dance, Rhythm Massage, and the Rhythms of Lovemaking as a switch on the dance), Albums (Roth's whole waves), Plans (the same `.wave.txt` files), Open in Spotify links, and a free wave of 30 minutes by default. Marks are never kept. Nothing is measured or listened to.
+Dance Wave: a web app at https://m0jpi.github.io/5rhythms-wave/, installable from Chrome, built from John's public repository `M0JPI/5rhythms-wave`. A browser can't hear Spotify, so it runs on **plan and clock, taps**: start a plan's first song in Spotify and tap ▶ together, and ♪⏭ or the song list puts the wave back with the music. It has the wheel, map, panels and modes (the dance, Rhythm Massage, and the Rhythms of Lovemaking as a switch on the dance), Albums (Roth's whole waves), Plans (the same `.wave.txt` files), Open in Spotify links, and a free wave of 30 minutes by default. Marks are never kept. Nothing is measured or listened to.
 
 ## Procedure: web app change (the UX, or a plan in the web app)
 

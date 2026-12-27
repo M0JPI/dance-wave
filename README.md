@@ -1,10 +1,10 @@
 <p align="center"><img src="static/icon-192.png" width="120" alt="Chaos's spiral on a plum disc"></p>
 
-# 🌈 5Rhythms Wave 🧚‍♂️🕺💃🏳️‍⚧️
+# 🌈 Dance Wave 🧚‍♂️🕺💃🏳️‍⚧️
 
 **Welcome, Faeries, and anyone who loves to move.**
 
-This is a little app for your phone, tablet or computer that holds the 5Rhythms wave on a wheel. The five rhythms are **Flowing, Staccato, Chaos, Lyrical and Stillness**: Gabrielle Roth's map from inertia to ecstasy. Put on the music, tap ▶, and let the wheel keep you company through the wave. It's free. It runs offline once installed, needs no account, and never sends anything anywhere.
+This is a little app for your phone, tablet or computer that holds a dance wave on a wheel. The five rhythms are **Flowing, Staccato, Chaos, Lyrical and Stillness**: Gabrielle Roth's map from inertia to ecstasy. Put on the music, tap ▶, and let the wheel keep you company through the wave. It's free. It runs offline once installed, needs no account, and never sends anything anywhere.
 
 It was made with love for the Radical Faeries: for heart circles, for dancing in a field or a front room, and for bodies of every shape, gender and mood.
 
@@ -56,7 +56,7 @@ How both apps work, the Windows app that listens and this phone app, is written 
 - **The shadow ring:** Gabrielle Roth, "Body and Soul", New Dimensions interview with Michael Toms (program 2704, 1998).
 - **The music** belongs to its makers. Please listen through Spotify or buy it, so the musicians are paid.
 
-5Rhythms® is a registered trademark of 5Rhythms Global. This is an independent, personal tool made out of love for the practice. It isn't their teaching and doesn't replace a class: if the wave moves you, find a 5Rhythms teacher near you and dance it with others. 🌍
+5Rhythms® is a registered trademark of 5Rhythms Global. Dance Wave is an independent, personal tool made out of love for the practice. It isn't connected with them, isn't their teaching and doesn't replace a class: if the wave moves you, find a 5Rhythms teacher near you and dance it with others. 🌍
 
 ---
 

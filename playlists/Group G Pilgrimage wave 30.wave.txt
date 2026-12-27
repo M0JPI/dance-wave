@@ -1,4 +1,4 @@
-# 5Rhythms Wave plan. Plain text: open it in Notepad and edit it freely.
+# Dance Wave plan. Plain text: open it in Notepad and edit it freely.
 # Each [song N] block is one song. segments: a lone rhythm (flowing) or time then rhythm,
 # like 0:00 flowing, 2:30 chaos. Rhythms: flowing staccato chaos lyrical stillness.
 
@@ -27,7 +27,7 @@ gaps:
   segments:    flowing
   confidence:  0.85
   borrowed:    no
-  why:         Opens the wave: your Flowing mark (from 1:52), an instrumental folk glide at about 100 bpm. Group G marked, not a 5Rhythms track
+  why:         Opens the wave: your Flowing mark (from 1:52), an instrumental folk glide at about 100 bpm. Group G marked, not a dance-wave track
   spotify_uri: spotify:track:1CUoQSxNsKl99B01em9J6l
   spotify_url: https://open.spotify.com/track/1CUoQSxNsKl99B01em9J6l
 

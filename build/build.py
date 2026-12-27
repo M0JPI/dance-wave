@@ -1,4 +1,4 @@
-"""Builds the 5Rhythms Wave phone app into _site/ for GitHub Pages: the page (app + plans in one file),
+"""Builds the Dance Wave phone app into _site/ for GitHub Pages: the page (app + plans in one file),
 the service worker, version.json, the manifest and the icons. Run from the repo root: python3 build/build.py"""
 import base64, hashlib, json, os, re, shutil
 D = "_site"; shutil.rmtree(D, ignore_errors=True); os.makedirs(D)
@@ -12,10 +12,10 @@ src = open("src/page.html", encoding="utf-8").read().replace("%%PLANS%%", "".joi
 assert src.count("</head>") == 1 and src.count("</body>") == 1
 build = hashlib.sha1(src.encode()).hexdigest()[:8]      # this build's name, checked against version.json
 SITE = "https://m0jpi.github.io/5rhythms-wave/"
-DESC = "Dance the 5Rhythms wave on the wheels, timed to your music: playlists, Roth's albums, the Rhythms of Lovemaking and Rhythm Massage."
+DESC = "Dance the wave on the wheels, timed to your music: playlists, Roth's albums, the Rhythms of Lovemaking and Rhythm Massage."
 # share-link tags (S2, v11.0.62): a shared link shows the icon, the name and a line
 og = f"""<meta property="og:type" content="website">
-<meta property="og:title" content="5Rhythms Wave">
+<meta property="og:title" content="Dance Wave">
 <meta property="og:description" content="{DESC}">
 <meta property="og:url" content="{SITE}">
 <meta property="og:image" content="{SITE}icon-512.png">
@@ -45,7 +45,7 @@ assert page.count('<meta charset="utf-8">') == 1
 page = page.replace('<meta charset="utf-8">', f'<meta charset="utf-8">\n<meta http-equiv="Content-Security-Policy" content="{csp}">')
 open(f"{D}/index.html", "w", encoding="utf-8").write(page)
 json.dump({"build": build}, open(f"{D}/version.json", "w"))
-json.dump({"name": "5Rhythms Wave", "short_name": "5R Wave", "id": "./", "start_url": "./", "scope": "./",
+json.dump({"name": "Dance Wave", "short_name": "Dance Wave", "id": "./", "start_url": "./", "scope": "./",
            "display": "standalone", "orientation": "any", "background_color": "#180f1f", "theme_color": "#180f1f",
            "lang": "en-GB", "dir": "ltr", "categories": ["health", "fitness", "lifestyle", "music"],
            "launch_handler": {"client_mode": "navigate-existing"},
@@ -54,7 +54,7 @@ json.dump({"name": "5Rhythms Wave", "short_name": "5R Wave", "id": "./", "start_
                          {"name": "Albums: Roth's whole waves", "short_name": "Albums", "url": "./?open=albums", "icons": [{"src": "icon-192.png", "sizes": "192x192"}]}],
            "screenshots": [{"src": "screenshot-narrow.jpg", "sizes": "824x1782", "type": "image/jpeg", "form_factor": "narrow", "label": "The wheel, the map and the rhythm buttons on a phone"},
                            {"src": "screenshot-wide.jpg", "sizes": "1280x720", "type": "image/jpeg", "form_factor": "wide", "label": "The wheel beside the map and the panel, side by side"}],
-           "description": "Dance the 5Rhythms wave on the wheels, timed to your music: playlists, Roth's albums, the Rhythms of Lovemaking and Rhythm Massage.",
+           "description": "Dance the wave on the wheels, timed to your music: playlists, Roth's albums, the Rhythms of Lovemaking and Rhythm Massage.",
            "icons": [{"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
                      {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
                      {"src": "icon-maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable"},
@@ -66,15 +66,15 @@ open(f"{D}/.nojekyll", "w").close()
 open(f"{D}/offline.html", "w", encoding="utf-8").write("""<!DOCTYPE html><html lang="en-GB"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#180f1f">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'self'">
-<title>5Rhythms Wave: offline</title><style>body{margin:0;min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;
+<title>Dance Wave: offline</title><style>body{margin:0;min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;
 background:#180f1f;color:#e8e6e2;font:16px/1.5 Roboto,system-ui,sans-serif;text-align:center;padding:24px;box-sizing:border-box}
 h1{font:600 24px Georgia,serif;color:#e8ba60;margin:16px 0 8px}p{color:#aaa0b0;max-width:30em;margin:4px 0}img{width:96px;height:96px}</style></head>
-<body><img src="icon-192.png" alt=""><h1>5Rhythms Wave</h1><p>No connection, and the app hasn't been saved on this device yet.</p>
+<body><img src="icon-192.png" alt=""><h1>Dance Wave</h1><p>No connection, and the app hasn't been saved on this device yet.</p>
 <p>Connect once and open it again: from then on it works offline.</p></body></html>
 """)
 files = ["./", "index.html", "offline.html", "manifest.webmanifest", "icon-192.png", "icon-512.png", "icon-maskable-192.png", "icon-maskable-512.png", "apple-touch-icon.png"]
 ver = hashlib.sha1(page.encode()).hexdigest()[:10]          # a new build gets a new cache, so the phone picks it up
-open(f"{D}/sw.js", "w").write(f"""// 5Rhythms Wave: keeps the app on the phone so it opens without a connection.
+open(f"{D}/sw.js", "w").write(f"""// Dance Wave: keeps the app on the phone so it opens without a connection.
 const CACHE = "5rw-{ver}", FILES = {json.dumps(files)};
 self.addEventListener("install", e => {{ e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES.map(f => new Request(f, {{cache: "reload"}}))))); self.skipWaiting(); }});
 self.addEventListener("activate", e => {{ e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== CACHE).map(k => caches.delete(k))))); self.clients.claim(); }});

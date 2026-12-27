@@ -1,4 +1,4 @@
-# 5Rhythms Wave plan. Plain text: open it in Notepad and edit it freely.
+# Dance Wave plan. Plain text: open it in Notepad and edit it freely.
 # Each [song N] block is one song. segments: a lone rhythm (flowing) or time then rhythm,
 # like 0:00 flowing, 2:30 chaos. Rhythms: flowing staccato chaos lyrical stillness.
 
@@ -12,7 +12,7 @@ spotify_album_url: https://open.spotify.com/album/0aHPjwNqdncr8nozCY9MpU
 spotify_album_start: 1
 total_seconds:    2617.2
 gaps:
-  - Roth's wave in album order; the titles don't name their rhythms, so they are John's (19 Dec 2026): The Calling a Flowing warm-up, Dolphin Flowing, the rest in 5Rhythms order
+  - Roth's wave in album order; the titles don't name their rhythms, so they are John's (19 Dec 2026): The Calling a Flowing warm-up, Dolphin Flowing, the rest in wave order
   - Lengths and links are Spotify's, from its catalogue (19 Dec 2026; Bones isn't in John's Exportify export)
 
 [song 1]
@@ -50,7 +50,7 @@ gaps:
   segments:    staccato
   confidence:  0.8
   borrowed:    no
-  why:         John: the rest in 5Rhythms order
+  why:         John: the rest in wave order
   spotify_uri: spotify:track:2fjUJabnQ0zUUOZjUnFlXF
   spotify_url: https://open.spotify.com/track/2fjUJabnQ0zUUOZjUnFlXF
 
@@ -63,7 +63,7 @@ gaps:
   segments:    chaos
   confidence:  0.8
   borrowed:    no
-  why:         John: the rest in 5Rhythms order
+  why:         John: the rest in wave order
   spotify_uri: spotify:track:14SV83VE7IBbBnjm9rTEH0
   spotify_url: https://open.spotify.com/track/14SV83VE7IBbBnjm9rTEH0
 
@@ -76,7 +76,7 @@ gaps:
   segments:    lyrical
   confidence:  0.8
   borrowed:    no
-  why:         John: the rest in 5Rhythms order
+  why:         John: the rest in wave order
   spotify_uri: spotify:track:4Ae5pWa6NvGibTneYFhOJe
   spotify_url: https://open.spotify.com/track/4Ae5pWa6NvGibTneYFhOJe
 
@@ -89,6 +89,6 @@ gaps:
   segments:    stillness
   confidence:  0.8
   borrowed:    no
-  why:         John: the rest in 5Rhythms order
+  why:         John: the rest in wave order
   spotify_uri: spotify:track:30NWJV3E1x8lbJCulyJtlK
   spotify_url: https://open.spotify.com/track/30NWJV3E1x8lbJCulyJtlK
