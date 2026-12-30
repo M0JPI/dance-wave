@@ -241,7 +241,7 @@ function filmMarkKey(marks, pos, dur, bounds){
 }
 
 // ------------------------------------------------------------------ state
-const APP_VERSION = "11.23";   // the spec's version number: the phone app and the spec share one numbering
+const APP_VERSION = "11.24";   // the spec's version number: the phone app and the spec share one numbering
 const MODES = ["dance","massage","lovemaking"];
 const S = store.get("state", null) || {mode:"dance", minutes:30, breath:{dance:false,massage:true,lovemaking:false}, plan:{}, t:{}};
 for (const m of MODES) S.t[m] = Object.assign({base:0, startedAt:0, running:false, offset:0, offSong:-1, marks:[], manual:"flowing", spent:{}, lastClk:null}, S.t[m] || {});
@@ -1248,7 +1248,7 @@ function menuSheet(){
     <p class="d">Tap the wheel to make it smaller, so more of the text shows, and again to make it bigger. Without a playlist the dance is a free wave (30 minutes; change it above): ▶ starts it, 1–5 say the rhythm, and each band fills as you dance it.</p>
     <p class="d">▏◀ and ▶▏ under the wheel move between songs in the dance, and between steps or rhythms in massage and lovemaking (on a playlist, until the song changes). ⟲ starts again. 1–5 mark the rhythm from here; ⌫ removes the mark now; hold it to clear them all. With no playlist, ▏◀ and ▶▏ step the rhythm. The Spotify button opens the playlist or album in Spotify, or Roth's Endless Wave Vol. 1 (voice-over) when none is chosen. Marks are never kept: they last only while the app is open.</p>
     <p class="d">With a keyboard: Tab goes through the buttons in screen order, the wheel included (Enter or Space presses the focused one); 1–5, Backspace, 0 twice to clear marks, Space, ← →, B the breath cue, S Spotify, E the next mode.</p>
-    <p class="credits">5Rhythms® is a registered trademark of 5Rhythms Global; Dance Wave is an independent personal tool, not connected with them and not their teaching. Version ${APP_VERSION}${window.APP_BUILD ? ` (build ${window.APP_BUILD})` : ""}, numbered with the spec. The code and the spec are on <a href="https://github.com/M0JPI/5rhythms-wave" target="_blank" rel="noopener">GitHub ↗</a>.</p>
+    <p class="credits">5Rhythms® is a registered trademark of 5Rhythms Global; Dance Wave is an independent personal tool, not connected with them and not their teaching. Version ${APP_VERSION}${window.APP_BUILD ? ` (build ${window.APP_BUILD})` : ""}, numbered with the spec. The code and the spec are on <a href="https://github.com/M0JPI/dance-wave" target="_blank" rel="noopener">GitHub ↗</a>.</p>
     <button class="btn" id="mWelcome">Show the welcome 🌈</button>
     <button class="btn" id="mReload">Reset the app ↻</button>`, "", "", true);
 }

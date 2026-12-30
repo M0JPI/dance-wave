@@ -2,7 +2,7 @@
 
 > **Public copy.** The master copy of this spec is kept in John's Claude project; this copy is made by `build/public_docs.py` from the common core and the web app's docs.
 
-Version 11.23 · 27 December 2026. The core of the spec and its master copy, kept in John's Claude project's library: what the apps share. Each app has its own spec beside it, with its reference docs: the web app's in `web-app/`, the other app's in its own folder (in the library only, never in the public copy). A public copy of the core and the web app's docs is in the web app's repository, `docs/` ("Editing this doc": the public copy). What changed when: "Version history", at the end.
+Version 11.24 · 30 December 2026. The core of the spec and its master copy, kept in John's Claude project's library: what the apps share. Each app has its own spec beside it, with its reference docs: the web app's in `web-app/`, the other app's in its own folder (in the library only, never in the public copy). A public copy of the core and the web app's docs is in the web app's repository, `docs/` ("Editing this doc": the public copy). What changed when: "Version history", at the end.
 
 | Part | Who reads it | What it holds |
 |---|---|---|
@@ -128,7 +128,7 @@ The project is one long conversation, so Claude.ai will compact it: earlier turn
 - **Version history:** one short line per version, in this core, for the spec and the web app; group old versions. The other app's history is in its own spec.
 - **Numbers:** the spec and the apps share one numbering (from v11.0, 5 Dec 2026): the web app always carries the spec's number (`APP_VERSION` in `app.js`, shown in ☰); the other app takes it only when it changes (its spec says how). Raise the number at the top of this core on every change (a doc-only change takes a point number, e.g. 7.2.1), and an app spec's or reference doc's version line when it changes (it says the version it last changed in); every change gets a line in this core's history.
 - **Saving:** the master copies are in the library: this core, `web-app/5Rhythms-web-app-spec.md` and `web-app/5Rhythms-ref-web-app.md`, and the other app's docs in its folder (its spec says where else they go). Start from a local copy and check it against the library's copy (the version line, and any change another thread made since), keeping those changes. Edit it in place (small edits, never retyping the doc), and put it back in the library as that file (`project_write` with `local_path`, to the same path).
-- **The public copy:** after saving, make the repository's `docs/` with `python3 build/public_docs.py <folder holding the core and web-app/>` in a clone of `M0JPI/5rhythms-wave`, and push. The public copy is this core and the web app's two docs, copied as they are. Nothing about the other app goes in these three docs beyond a pointer to its spec (the build refuses a copy that names it): what it does belongs in its own spec, and its docs never go in the public copy.
+- **The public copy:** after saving, make the repository's `docs/` with `python3 build/public_docs.py <folder holding the core and web-app/>` in a clone of `M0JPI/dance-wave`, and push. The public copy is this core and the web app's two docs, copied as they are. Nothing about the other app goes in these three docs beyond a pointer to its spec (the build refuses a copy that names it): what it does belongs in its own spec, and its docs never go in the public copy.
 - **Every save** also sends John each changed `.md` file itself, so he can read it rendered, then says in the conversation what changed.
 
 # Part 3 — Procedures
@@ -277,6 +277,7 @@ The spec and the web app; the other app's history is in its own spec. Detail liv
 
 | Version | What changed |
 |---|---|
+| v11.24 | Web app: the repository is now `M0JPI/dance-wave` and the app's address https://m0jpi.github.io/dance-wave/ (John renamed it): the README, the share-link tags, the GitHub link in ☰ and these docs follow. The doc file names and the `5rw:` storage keys stay |
 | v11.23 | Web app: renamed Dance Wave (it was 5Rhythms Wave): the app's name, title, install name, descriptions, welcome, README, plan-file headers and these docs. Kept: the trademark note, the web address, the repository and doc file names, the `5rw:` storage keys. The other app keeps its name |
 | v11.22 | Web app: *Stop The Cavalry* has its Spotify link (John's) |
 | v11.21 | Web app: Christmas Wave as John's Spotify playlist now has it: *Stop The Cavalry* in second place, *O Come, O Come, Emmanuel* out |

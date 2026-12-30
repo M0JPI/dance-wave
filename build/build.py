@@ -11,7 +11,7 @@ for b in order:
 src = open("src/page.html", encoding="utf-8").read().replace("%%PLANS%%", "".join(parts)).replace("%%APP%%", open("src/app.js", encoding="utf-8").read())
 assert src.count("</head>") == 1 and src.count("</body>") == 1
 build = hashlib.sha1(src.encode()).hexdigest()[:8]      # this build's name, checked against version.json
-SITE = "https://m0jpi.github.io/5rhythms-wave/"
+SITE = "https://m0jpi.github.io/dance-wave/"
 DESC = "Dance the wave on the wheels, timed to your music: playlists, Roth's albums, the Rhythms of Lovemaking and Rhythm Massage."
 # share-link tags (S2, v11.0.62): a shared link shows the icon, the name and a line
 og = f"""<meta property="og:type" content="website">

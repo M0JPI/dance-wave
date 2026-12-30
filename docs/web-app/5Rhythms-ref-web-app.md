@@ -2,11 +2,11 @@
 
 > **Public copy.** The master copy of this spec is kept in John's Claude project; this copy is made by `build/public_docs.py` from the common core and the web app's docs.
 
-Version 11.23 · 27 December 2026 (the version this doc last changed in). The web app's reference doc, in `web-app/`: read the core, `5Rhythms-app-spec.md`, and the web app spec, `web-app/5Rhythms-web-app-spec.md`, first; this doc holds the web app's detail. Its earlier history (web 1.0–1.3.13, 5 Dec 2026) is in the core's "Version history".
+Version 11.24 · 30 December 2026 (the version this doc last changed in). The web app's reference doc, in `web-app/`: read the core, `5Rhythms-app-spec.md`, and the web app spec, `web-app/5Rhythms-web-app-spec.md`, first; this doc holds the web app's detail. Its earlier history (web 1.0–1.3.13, 5 Dec 2026) is in the core's "Version history".
 
 ## What it is
 
-Dance Wave (5Rhythms Wave until v11.23; the address, the repository and the doc file names keep the old name, so links and installed copies go on working) is a progressive web app (PWA) for Android and iPhone browsers, tablets and Chromebooks: https://m0jpi.github.io/5rhythms-wave/, from John's public repository `M0JPI/5rhythms-wave` (its README welcomes the Radical Faeries). Chrome offers **Install app**, and it then runs in its own window with the app's icon (Chaos's spiral on the plum disc).
+Dance Wave (5Rhythms Wave until v11.23; the address and the repository took the new name in v11.24, and only the doc file names keep the old one) is a progressive web app (PWA) for Android and iPhone browsers, tablets and Chromebooks: https://m0jpi.github.io/dance-wave/, from John's public repository `M0JPI/dance-wave` (its README welcomes the Radical Faeries). Chrome offers **Install app**, and it then runs in its own window with the app's icon (Chaos's spiral on the plum disc).
 
 A browser can't hear Spotify, so it runs on **plan and clock, taps**: you start a plan's first song in Spotify and tap ▶ together, and the wave runs on a clock; when Spotify moves to the next song early or late, ♪⏭ or a tap on the song in the song list puts the wave back with the music. Nothing is measured or listened to. The wheel, map, starburst, sperm and egg, breath cue and panels are drawn in canvas, with the five role icons beside each practice word (v11.0.10: the dancer's footprints, the singer's notes, the poet's nib and writing, the actor's two masks, the healer's hands).
 
@@ -69,7 +69,7 @@ Marks are never kept (v11.0, as web 1.3.13): 1–5 in the dance, on a plan or th
 
 ## ☰ (settings)
 
-Settings, its Reset panel and the welcome open from the top of the screen (v11.0.2); Albums, Playlists and the song list rise from the bottom. The breath cue for the mode; the free wave's length (the dance) or the session length without a plan; Full screen; how it works; the trademark note ("5Rhythms® is a registered trademark of 5Rhythms Global; Dance Wave is an independent personal tool, not connected with them and not their teaching"), the version (`Version 11.0.32 (build …)`) with a link to the code and spec on GitHub (`https://github.com/M0JPI/5rhythms-wave`; v11.0.31; the sources of the wheels are not repeated here, they are at the foot of every panel with the trademark note); **Show the welcome 🌈** and **Reset the app ↻**. Reset opens a panel in the app that asks first ("Reset it ↻", "Keep everything"), then clears what the app keeps on the device (settings, clock, the welcome), empties its cache and service worker and loads the newest version.
+Settings, its Reset panel and the welcome open from the top of the screen (v11.0.2); Albums, Playlists and the song list rise from the bottom. The breath cue for the mode; the free wave's length (the dance) or the session length without a plan; Full screen; how it works; the trademark note ("5Rhythms® is a registered trademark of 5Rhythms Global; Dance Wave is an independent personal tool, not connected with them and not their teaching"), the version (`Version 11.0.32 (build …)`) with a link to the code and spec on GitHub (`https://github.com/M0JPI/dance-wave`; v11.0.31; the sources of the wheels are not repeated here, they are at the foot of every panel with the trademark note); **Show the welcome 🌈** and **Reset the app ↻**. Reset opens a panel in the app that asks first ("Reset it ↻", "Keep everything"), then clears what the app keeps on the device (settings, clock, the welcome), empties its cache and service worker and loads the newest version.
 
 The **welcome** ("Welcome, Faerie 🌈🧚‍♂️") shows on first opening. Its buttons: Let's dance 🕺💃 and 🎄 ("Albums and Playlists": Christmas); Reset is only in ☰ (v11.18).
 
@@ -89,7 +89,7 @@ The **welcome** ("Welcome, Faerie 🌈🧚‍♂️") shows on first opening. It
 
 ## The repository and the build
 
-`M0JPI/5rhythms-wave` holds:
+`M0JPI/dance-wave` holds:
 
 | Path | What |
 |---|---|
