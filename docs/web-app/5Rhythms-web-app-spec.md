@@ -2,7 +2,7 @@
 
 > **Public copy.** The master copy of this spec is kept in John's Claude project; this copy is made by `build/public_docs.py` from the common core and the web app's docs.
 
-Version 11.24 · 30 December 2026. The web app's spec, kept in John's Claude project's library (`web-app/`) and in the public copy (`docs/web-app/` in its repository). Read the core, `5Rhythms-app-spec.md`, first, all of it: it holds what both apps share (the working rules, the plan file and the planning steps, the version history). Then this doc, and for a web app change its reference doc, `web-app/5Rhythms-ref-web-app.md` (the screen, the modes, the albums and playlists, marks, ☰, storage, installing, the repository and the build). Its history is in the core's "Version history".
+Version 11.25 · 30 December 2026. The web app's spec, kept in John's Claude project's library (`web-app/`) and in the public copy (`docs/web-app/` in its repository). Read the core, `5Rhythms-app-spec.md`, first, all of it: it holds what both apps share (the working rules, the plan file and the planning steps, the version history). Then this doc, and for a web app change its reference doc, `web-app/5Rhythms-ref-web-app.md` (the screen, the modes, the albums and playlists, marks, ☰, storage, installing, the repository and the build). Its history is in the core's "Version history".
 
 ## What the web app is
 
@@ -30,4 +30,5 @@ Codes as the core's "Backlog" says.
 
 ## Notes
 
+- (30 Dec, v11.25) John's web apps share one address, `m0jpi.github.io`, and so one store of caches and service workers. Each manifest needs an `id` with its own folder in it (`/dance-wave/`): `./` is worked out from the address, not the folder, so all of them had the same identity and a Chromebook took them for one app. An app may clear only its own things: caches named `5rw-…`, the service worker for its own folder, storage under `5rw:`.
 - (5 Dec, web 1.2.8) Chrome on Android drops a page's canvases while it is in the background (switching to Spotify), and they come back blank: anything drawn once and kept (the wheel, the map, the button symbols) must be drawn again on return and when a canvas reports itself lost; and the wheel's area can change size after drawing, so it is refitted whenever it does. (5 Dec, v11.0.23) Redraw the way Chrome's guidance says rather than on every return: listen for `contextlost`/`contextrestored` on every kept canvas, check once on return, use a ResizeObserver, and do the work once in the next frame; redrawing everything on each return was the stall other apps don't have.

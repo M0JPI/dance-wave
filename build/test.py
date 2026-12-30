@@ -62,6 +62,7 @@ async def main():
             ie = [e for e in (await cdp.send("Page.getInstallabilityErrors")).get("installabilityErrors", []) if e.get("errorId") != "in-incognito"]   # test browsers are incognito
             if ie: fails.append("install: " + "; ".join(e.get("errorId", "?") for e in ie))
             m = await pg.evaluate("fetch('manifest.webmanifest').then(r => r.json())")
+            if m.get("id") != "/dance-wave/": fails.append("manifest: id must be /dance-wave/, or computers take every app on this address for one app")
             if len(m.get("shortcuts", [])) != 3 or len(m.get("screenshots", [])) != 2 or sum(i["purpose"] == "maskable" for i in m["icons"]) != 2:
                 fails.append("manifest: shortcuts, screenshots or maskable icons missing")
             # a shortcut address opens straight to its mode, with no welcome

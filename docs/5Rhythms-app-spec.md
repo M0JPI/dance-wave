@@ -2,7 +2,7 @@
 
 > **Public copy.** The master copy of this spec is kept in John's Claude project; this copy is made by `build/public_docs.py` from the common core and the web app's docs.
 
-Version 11.24 · 30 December 2026. The core of the spec and its master copy, kept in John's Claude project's library: what the apps share. Each app has its own spec beside it, with its reference docs: the web app's in `web-app/`, the other app's in its own folder (in the library only, never in the public copy). A public copy of the core and the web app's docs is in the web app's repository, `docs/` ("Editing this doc": the public copy). What changed when: "Version history", at the end.
+Version 11.25 · 30 December 2026. The core of the spec and its master copy, kept in John's Claude project's library: what the apps share. Each app has its own spec beside it, with its reference docs: the web app's in `web-app/`, the other app's in its own folder (in the library only, never in the public copy). A public copy of the core and the web app's docs is in the web app's repository, `docs/` ("Editing this doc": the public copy). What changed when: "Version history", at the end.
 
 | Part | Who reads it | What it holds |
 |---|---|---|
@@ -277,6 +277,7 @@ The spec and the web app; the other app's history is in its own spec. Detail liv
 
 | Version | What changed |
 |---|---|
+| v11.25 | Web app: its own identity (`id` in the manifest), so a Chromebook no longer takes it, Dance Cycle and Unwork Dance for one app; updating and Reset clear only this app's saved copy, not theirs |
 | v11.24 | Web app: the repository is now `M0JPI/dance-wave` and the app's address https://m0jpi.github.io/dance-wave/ (John renamed it): the README, the share-link tags, the GitHub link in ☰ and these docs follow. The doc file names and the `5rw:` storage keys stay |
 | v11.23 | Web app: renamed Dance Wave (it was 5Rhythms Wave): the app's name, title, install name, descriptions, welcome, README, plan-file headers and these docs. Kept: the trademark note, the web address, the repository and doc file names, the `5rw:` storage keys. The other app keeps its name |
 | v11.22 | Web app: *Stop The Cavalry* has its Spotify link (John's) |

@@ -241,7 +241,7 @@ function filmMarkKey(marks, pos, dur, bounds){
 }
 
 // ------------------------------------------------------------------ state
-const APP_VERSION = "11.24";   // the spec's version number: the phone app and the spec share one numbering
+const APP_VERSION = "11.25";   // the spec's version number: the phone app and the spec share one numbering
 const MODES = ["dance","massage","lovemaking"];
 const S = store.get("state", null) || {mode:"dance", minutes:30, breath:{dance:false,massage:true,lovemaking:false}, plan:{}, t:{}};
 for (const m of MODES) S.t[m] = Object.assign({base:0, startedAt:0, running:false, offset:0, offSong:-1, marks:[], manual:"flowing", spent:{}, lastClk:null}, S.t[m] || {});
@@ -546,8 +546,8 @@ async function doReset(){
   resetting = true; closeSheet(); toast("Resetting…");
   const soon = (pr) => Promise.race([Promise.resolve(pr).catch(() => {}), new Promise(r => setTimeout(r, 2000))]);   // no slow step can hold it up
   try { Object.keys(localStorage).filter(k => k.startsWith("5rw:")).forEach(k => localStorage.removeItem(k)); } catch(e){}
-  try { await soon((async () => { const regs = await (navigator.serviceWorker?.getRegistrations() || []); await Promise.all(regs.map(r => r.unregister())); })()); } catch(e){}
-  try { await soon((async () => { const ks = await (window.caches ? caches.keys() : []); await Promise.all(ks.map(k => caches.delete(k))); })()); } catch(e){}
+  try { await soon((async () => { const regs = await (navigator.serviceWorker?.getRegistrations() || []); await Promise.all(regs.filter(r => r.scope === new URL("./", location.href).href).map(r => r.unregister()));   /* this app's only: other apps share the address */  })()); } catch(e){}
+  try { await soon((async () => { const ks = await (window.caches ? caches.keys() : []); await Promise.all(ks.filter(k => k.startsWith("5rw-")).map(k => caches.delete(k))); })()); } catch(e){}
   location.replace("./?b=" + Date.now());   // the newest page, not one GitHub kept
 }
 function redrawAll(){ if (!G.ctx) return; G.R = 0; MAP.key = null; layout(); refreshUI("panel"); }

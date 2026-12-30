@@ -45,7 +45,7 @@ assert page.count('<meta charset="utf-8">') == 1
 page = page.replace('<meta charset="utf-8">', f'<meta charset="utf-8">\n<meta http-equiv="Content-Security-Policy" content="{csp}">')
 open(f"{D}/index.html", "w", encoding="utf-8").write(page)
 json.dump({"build": build}, open(f"{D}/version.json", "w"))
-json.dump({"name": "Dance Wave", "short_name": "Dance Wave", "id": "./", "start_url": "./", "scope": "./",
+json.dump({"name": "Dance Wave", "short_name": "Dance Wave", "id": "/dance-wave/", "start_url": "./", "scope": "./",
            "display": "standalone", "orientation": "any", "background_color": "#180f1f", "theme_color": "#180f1f",
            "lang": "en-GB", "dir": "ltr", "categories": ["health", "fitness", "lifestyle", "music"],
            "launch_handler": {"client_mode": "navigate-existing"},
@@ -77,7 +77,7 @@ ver = hashlib.sha1(page.encode()).hexdigest()[:10]          # a new build gets a
 open(f"{D}/sw.js", "w").write(f"""// Dance Wave: keeps the app on the phone so it opens without a connection.
 const CACHE = "5rw-{ver}", FILES = {json.dumps(files)};
 self.addEventListener("install", e => {{ e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES.map(f => new Request(f, {{cache: "reload"}}))))); self.skipWaiting(); }});
-self.addEventListener("activate", e => {{ e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== CACHE).map(k => caches.delete(k))))); self.clients.claim(); }});
+self.addEventListener("activate", e => {{ e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k.startsWith("5rw-") && k !== CACHE).map(k => caches.delete(k))))); self.clients.claim(); }});
 self.addEventListener("fetch", e => {{
   if (e.request.method !== "GET" || new URL(e.request.url).origin !== location.origin) return;
   // Quick return: a plain open of the app shows the saved copy at once and refreshes it in the background, so
