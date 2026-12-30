@@ -10,7 +10,7 @@ It was made with love for the Radical Faeries: for heart circles, for dancing in
 
 ## ✨ Open it, or install it
 
-**👉 https://m0jpi.github.io/5rhythms-wave/**
+**👉 https://m0jpi.github.io/dance-wave/**
 
 To keep it on your phone like any other app:
 
