@@ -3,15 +3,15 @@
 # like 0:00 flowing, 2:30 chaos. Rhythms: flowing staccato chaos lyrical stillness.
 
 kind:             wave_plan
-version:          1
+version:          2
 name:             Daddy Lessons
 created_by:       Claude.ai
 spotify_playlist: 5R · Daddy Lessons
 spotify_playlist_url: https://open.spotify.com/playlist/2sfE0GpjZBvgOEaddjsLL0
-total_seconds:    2636.3
+total_seconds:    2601.5
 gaps:
   - Theme: healing from Daddy wounds and becoming a good gay Daddy. It runs from the wound (absent fathers, naming the hurt), through what the father taught (Daddy Lessons), anger and shaking it off, to being the steady, protective one: a shoulder, a promise, and the oldest wound sung back at the end. Links are through titles, mood and the stories the songs tell, not literal lyrics
-  - Plan check, by my count: 43:56 in all; Flowing 18.3%, Staccato 10.9%, Chaos 28.8%, Lyrical 16.8%, Stillness 25.2% (targets 20/20/20/15/25: Flowing 2 under, Staccato 9 under, Chaos 9 over, Lyrical 2 over, Stillness 0 over). Chaos is deliberately high: two full Chaos songs plus the end of Fix You, for the detector
+  - Plan check, by my count: 43:22 in all; Flowing 18.6%, Staccato 11.1%, Chaos 29.1%, Lyrical 17.0%, Stillness 24.2% (targets 20/20/20/15/25: Flowing 1 under, Staccato 9 under, Chaos 9 over, Lyrical 2 over, Stillness 1 under). Chaos is deliberately high: two full Chaos songs plus the end of Fix You, for the detector
   - Shake It Out and Hurt are your two links. I could only read their titles, so the artists, durations and tempos are from memory: check them in the app and fix duration and total_seconds if they differ
   - Every rhythm is my reading of the style (0.3 to 0.35), not a tag or mark: mark each song 1-5 where it isn't what the plan says
   - Fix You changes rhythm inside the song (lyrical, then chaos from about 3:05 by my estimate): move the time to where you feel the shift
@@ -141,11 +141,11 @@ gaps:
   title:       Gymnopédie No. 1
   artist:      Erik Satie
   album:       Erik Satie & Friends
-  duration:    3:26
+  duration:    2:50.5
   segments:    stillness
   confidence:  0.4
   borrowed:    no
-  why:         The peaceful, resolved ending: solo piano, no words, slow and spacious. Wordless Stillness for the detector (72 bpm on Spotify, Philippe Entremont's recording); join -20% from Hurt's guessed tempo, which is unchecked
-  spotify_uri: spotify:track:5NGtFXVpXSvwunEIGeviY3
-  spotify_url: https://open.spotify.com/track/5NGtFXVpXSvwunEIGeviY3
+  why:         The peaceful, resolved ending: solo piano, no words, slow and spacious. Wordless Stillness for the detector (88 bpm on Spotify; the recording in John's Spotify playlist, credited to Satie and Francis Poulenc); join about -3% from Hurt at 91 bpm
+  spotify_uri: spotify:track:1b9bGEtNOmiMD5gq7dGrxn
+  spotify_url: https://open.spotify.com/track/1b9bGEtNOmiMD5gq7dGrxn
 

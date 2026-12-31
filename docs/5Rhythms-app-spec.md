@@ -2,7 +2,7 @@
 
 > **Public copy.** The master copy of this spec is kept in John's Claude project; this copy is made by `build/public_docs.py` from the common core and the web app's docs.
 
-Version 11.26 · 31 December 2026. The core of the spec and its master copy, kept in John's Claude project's library: what the apps share. Each app has its own spec beside it, with its reference docs: the web app's in `web-app/`, the other app's in its own folder (in the library only, never in the public copy). A public copy of the core and the web app's docs is in the web app's repository, `docs/` ("Editing this doc": the public copy). What changed when: `web-app/5Rhythms-version-history.md`, which no job needs to read.
+Version 11.27 · 31 December 2026. The core of the spec and its master copy, kept in John's Claude project's library: what the apps share. Each app has its own spec beside it, with its reference docs: the web app's in `web-app/`, the other app's in its own folder (in the library only, never in the public copy). A public copy of the core and the web app's docs is in the web app's repository, `docs/` ("Editing this doc": the public copy). What changed when: `web-app/5Rhythms-version-history.md`, which no job needs to read.
 
 | Part | Who reads it | What it holds |
 |---|---|---|

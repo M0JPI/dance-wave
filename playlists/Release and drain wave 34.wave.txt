@@ -3,15 +3,15 @@
 # like 0:00 flowing, 2:30 chaos. Rhythms: flowing staccato chaos lyrical stillness.
 
 kind:             wave_plan
-version:          1
+version:          2
 name:             Release and drain wave (34 min)
 created_by:       Claude.ai
 spotify_playlist: 5R · Release and drain wave
 spotify_playlist_url: https://open.spotify.com/playlist/1oxxYazRXTHarqKFnZnb8y
-total_seconds:    2030.3
+total_seconds:    2019.7
 gaps:
   - An arc built from your timeline: arrival and drive, a first peak (the -2:52 release), a drained tender dip (-1:17), a slower heavier second drive and peak (-1:07 and -0:41), a tender close (-0:08), then Stillness
-  - Plan check, by my count: 33:50 in all; Flowing 13.0%, Staccato 18.8%, Chaos 17.5%, Lyrical 28.9%, Stillness 21.8%. The rhythm order is deliberate and the plan check will flag the repeats
+  - Plan check, by my count: 33:40 in all; Flowing 13.1%, Staccato 18.4%, Chaos 17.6%, Lyrical 29.1%, Stillness 21.9%. The rhythm order is deliberate and the plan check will flag the repeats
   - No song is in Group G or any earlier plan from this chat. Every rhythm is a cultural tag (0.3 to 0.6), not a mark: mark each song 1-5 where it isn't what the plan says
   - Joins, by Spotify tempo (short way round the octave) and energy on its 0-1 scale: none flagged (all within 15% tempo and 0.3 energy)
   - Two peaks, the second lower in energy than the first, as the arc says: Gimme Some Lovin' (0.56) after Hong Kong Garden (0.72)
@@ -35,7 +35,7 @@ gaps:
   title:       Chaise Longue
   artist:      Wet Leg
   album:       Chaise Longue
-  duration:    3:28.1
+  duration:    3:16.9
   segments:    staccato
   confidence:  0.6
   borrowed:    no
@@ -73,14 +73,14 @@ gaps:
   n:           5
   title:       Apache
   artist:      The Shadows
-  album:       The Shadows' Greatest Hits
-  duration:    2:54.2
+  album:       Shadows Are Go!
+  duration:    2:54.8
   segments:    staccato
   confidence:  0.5
   borrowed:    no
   why:         A slower second drive, wordless (staccato by cultural tag 0.5, 134 bpm, energy 0.45, no sung words); join -2% tempo, -0.08 energy
-  spotify_uri: spotify:track:1aAxg5rWVFy6p94IWzO9pN
-  spotify_url: https://open.spotify.com/track/1aAxg5rWVFy6p94IWzO9pN
+  spotify_uri: spotify:track:4Y8WD0bbvBlSpC7nZ9DSzC
+  spotify_url: https://open.spotify.com/track/4Y8WD0bbvBlSpC7nZ9DSzC
 
 [song 6]
   n:           6

@@ -2,10 +2,11 @@
 
 > **Public copy.** The master copy of this spec is kept in John's Claude project; this copy is made by `build/public_docs.py` from the common core and the web app's docs.
 
-Version 11.26 · 31 December 2026. The history of the spec and the web app, moved out of the core, `5Rhythms-app-spec.md`, in v11.25.1. No job needs to read it: open it only to add a line or to look up when something changed. The other app's history is in its own spec. Detail lives in the section that describes what the apps do now. Doc-only changes are marked "Doc only". Lines before v11.25.1 that say "this history" or "this core" were written in the core.
+Version 11.27 · 31 December 2026. The history of the spec and the web app, moved out of the core, `5Rhythms-app-spec.md`, in v11.25.1. No job needs to read it: open it only to add a line or to look up when something changed. The other app's history is in its own spec. Detail lives in the section that describes what the apps do now. Doc-only changes are marked "Doc only". Lines before v11.25.1 that say "this history" or "this core" were written in the core.
 
 | Version | What changed |
 |---|---|
+| v11.27 | Web app: Daddy Lessons and Release and drain (both version 2) fit John's Spotify playlists: the shorter *Gymnopédie No. 1*, his copy of *Apache*, and *Chaise Longue* at Spotify's length |
 | v11.26 | Web app: six more playlists open their Spotify playlist with ↗ (John's links): Gay Fecundity 36, Daddy Lessons, Release and drain, Group G Tavern 30, Group G Pilgrimage 30 and Old Instruments, New Fire |
 | v11.25.1 | Doc only: a job reads only the docs it needs, as the project instructions say ("Every thread" in the core); K4: this history moves out of the core into its own doc; the web app stays 11.25 until its next push |
 | v11.25 | Web app: its own identity (`id` in the manifest), so a Chromebook no longer takes it, Dance Cycle and Unwork Dance for one app; updating and Reset clear only this app's saved copy, not theirs |
