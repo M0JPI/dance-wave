@@ -7,6 +7,7 @@ version:          1
 name:             Gay Fecundity wave 36
 created_by:       Claude.ai
 spotify_playlist: 5R · Gay Fecundity wave 36
+spotify_playlist_url: https://open.spotify.com/playlist/7n0g2f51G0cbQ8u927vzIN
 total_seconds:    2162.3
 gaps:
   - Gay men's generative abundance (love, desire, creativity, chosen family: your "90% fecundity") alongside the small share of biological children ("18% fertility"). I've taken those figures as your framing, not checked them, and carried the theme in songs by and about gay men, from Spotify, not from your playlists

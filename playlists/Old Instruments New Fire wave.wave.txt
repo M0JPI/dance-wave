@@ -7,6 +7,7 @@ version:          1
 name:             Old Instruments, New Fire: fresh adventurous wave (29 min)
 created_by:       Claude.ai
 spotify_playlist: 5R · Old Instruments, New Fire
+spotify_playlist_url: https://open.spotify.com/playlist/5rS2F5pVNgT8IsaxhCCFUO
 total_seconds:    1745.6
 gaps:
   - Chaos rests on judgement: Iron Man (Stary Olsa) is tagged Chaos at only 0.35 and is sung. If it feels wrong, swap in Highway to Hell or Child in Time from the same Stary Olsa album.

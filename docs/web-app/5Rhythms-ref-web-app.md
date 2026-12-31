@@ -2,7 +2,7 @@
 
 > **Public copy.** The master copy of this spec is kept in John's Claude project; this copy is made by `build/public_docs.py` from the common core and the web app's docs.
 
-Version 11.25 · 30 December 2026 (the version this doc last changed in). The web app's reference doc, in `web-app/`: read the core, `5Rhythms-app-spec.md`, and the web app spec, `web-app/5Rhythms-web-app-spec.md`, first; this doc holds the web app's detail. Its earlier history (web 1.0–1.3.13, 5 Dec 2026) is in the core's "Version history".
+Version 11.26 · 31 December 2026 (the version this doc last changed in). The web app's reference doc, in `web-app/`: read the core, `5Rhythms-app-spec.md`, and the web app spec, `web-app/5Rhythms-web-app-spec.md`, first; this doc holds the web app's detail. Its earlier history (web 1.0–1.3.13, 5 Dec 2026) is in the core's "Version history".
 
 ## What it is
 
@@ -61,7 +61,7 @@ A web app can't play Spotify itself: Spotify's own player for web pages needs a 
 - **Playlists** (the plans) holds John's plans, built in, grouped by kind (dance, massage, lovemaking), and loads a `.wave.txt` from the device. Each playlist, like each album, has a bar of its rhythms' colours under its name, each band as long as its rhythm lasts (`planBar`; on playlists from v11.14).
 - **Christmas** (v11.16): a playlist with `season: christmas` in its header (the Christmas Wave) is listed first, under its own heading in every mode, and only from 1 December to 6 January by the device's date (`isChristmas`), or at any time once 🎄 has turned it on. **🎄** is on the welcome, beside Let's dance (☰, Show the welcome brings it back): it opens Playlists with the Christmas Wave at the top. Out of season the choice is kept (`5rw:christmas`) until 🎄 is pressed again, which puts the playlist away, or a Reset. When it goes out of sight while chosen, the free wave takes over (at the next start, or at once with 🎄). Plans use the plan file ("Plan file" in the core).
 - **Open in Spotify:** ↗ on each album opens its Spotify album (at `spotify_album_start`); on each plan its playlist (`spotify_playlist_url`) or else its first song; on each song in the song list that song. The help line at the top of Albums, Plans and the song list holds a green label (↗ opens …) inside its sentence that opens the first one listed, and the song list has a big **Open in Spotify ↗** button.
-- **Playlist links:** the build adds `spotify_playlist_url` to John's plans that have a Spotify playlist (nine on 5 Dec 2026: Manly Fecundity 36, Ancestors 30 and 56, Our Quaker Wave, Finding a Way, Sea to Stillness, Eclectic 1, Encounter 30 (a lovemaking plan) and 69 Love Songs 1). In the repository the links are already in the plan files.
+- **Playlist links:** `spotify_playlist_url` is in the plan file of each of John's playlists that has a Spotify playlist (17 from v11.26: Manly Fecundity 36, Gay Fecundity 36, Ancestors 30 and 56, Our Quaker Wave, Finding a Way, Sea to Stillness, Eclectic 1, Encounter 30 (a lovemaking plan), 69 Love Songs 1, Night Waltz, Christmas Wave, Daddy Lessons, Release and drain, Group G Tavern 30, Group G Pilgrimage 30 and Old Instruments, New Fire). The rest open their first song.
 
 ## Marks
 

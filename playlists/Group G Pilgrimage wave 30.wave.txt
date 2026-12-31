@@ -7,6 +7,7 @@ version:          1
 name:             Group G Pilgrimage wave 30
 created_by:       Claude.ai
 spotify_playlist: 5R · Group G Pilgrimage wave 30
+spotify_playlist_url: https://open.spotify.com/playlist/0yJj8wX7uFTYeso8BrNjlz
 total_seconds:    1799.2
 gaps:
   - Plan check, by my count: 29:59 in all; Flowing 22.3%, Staccato 20.2%, Chaos 18.4%, Lyrical 14.9%, Stillness 24.2% (targets 20/20/20/15/25: all within 3 points)

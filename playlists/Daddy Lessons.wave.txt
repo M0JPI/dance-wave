@@ -7,6 +7,7 @@ version:          1
 name:             Daddy Lessons
 created_by:       Claude.ai
 spotify_playlist: 5R · Daddy Lessons
+spotify_playlist_url: https://open.spotify.com/playlist/2sfE0GpjZBvgOEaddjsLL0
 total_seconds:    2636.3
 gaps:
   - Theme: healing from Daddy wounds and becoming a good gay Daddy. It runs from the wound (absent fathers, naming the hurt), through what the father taught (Daddy Lessons), anger and shaking it off, to being the steady, protective one: a shoulder, a promise, and the oldest wound sung back at the end. Links are through titles, mood and the stories the songs tell, not literal lyrics
