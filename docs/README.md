@@ -1,6 +1,7 @@
 # The Dance Wave spec
 
-- [`5Rhythms-app-spec.md`](5Rhythms-app-spec.md): the core: the working rules, planning a wave playlist, the plan file, the history.
+- [`5Rhythms-app-spec.md`](5Rhythms-app-spec.md): the core: the working rules, planning a wave playlist, the plan file.
+- [`web-app/5Rhythms-version-history.md`](web-app/5Rhythms-version-history.md): what changed when.
 - [`web-app/5Rhythms-web-app-spec.md`](web-app/5Rhythms-web-app-spec.md): this web app: what it is and how it is changed.
 - [`web-app/5Rhythms-ref-web-app.md`](web-app/5Rhythms-ref-web-app.md): the web app in detail: the screen, modes, albums and playlists, installing, the build.
 

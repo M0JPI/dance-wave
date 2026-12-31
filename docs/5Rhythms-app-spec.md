@@ -2,7 +2,7 @@
 
 > **Public copy.** The master copy of this spec is kept in John's Claude project; this copy is made by `build/public_docs.py` from the common core and the web app's docs.
 
-Version 11.25 · 30 December 2026. The core of the spec and its master copy, kept in John's Claude project's library: what the apps share. Each app has its own spec beside it, with its reference docs: the web app's in `web-app/`, the other app's in its own folder (in the library only, never in the public copy). A public copy of the core and the web app's docs is in the web app's repository, `docs/` ("Editing this doc": the public copy). What changed when: "Version history", at the end.
+Version 11.25.1 · 31 December 2026. The core of the spec and its master copy, kept in John's Claude project's library: what the apps share. Each app has its own spec beside it, with its reference docs: the web app's in `web-app/`, the other app's in its own folder (in the library only, never in the public copy). A public copy of the core and the web app's docs is in the web app's repository, `docs/` ("Editing this doc": the public copy). What changed when: `web-app/5Rhythms-version-history.md`, which no job needs to read.
 
 | Part | Who reads it | What it holds |
 |---|---|---|
@@ -10,7 +10,7 @@ Version 11.25 · 30 December 2026. The core of the spec and its master copy, kep
 | **2 Every thread** | every Claude thread | the working rules: model check, reading, answering, privacy, token use, wrap-ups, editing the spec |
 | **3 Procedures** | the thread doing that job | plan questions and planning a wave playlist (each app's own procedures are in its spec) |
 | **4 Reference** | threads, where a procedure points | an index of the docs; the plan file |
-| **5 Backlog and history** | both | changes to the spec and to both apps; the version history of the spec and the web app |
+| **5 Backlog** | both | changes to the spec and to both apps |
 
 Each fact lives in one place; elsewhere its section is named in quotes ("Plan file"). "This doc" means the spec: this core, the app specs and their reference docs; Part 4's index says which doc holds a section.
 
@@ -31,7 +31,8 @@ Each fact lives in one place; elsewhere its section is named in quotes ("Plan fi
 
 ## In the library (the project's files)
 
-- **The spec:** this core, `5Rhythms-app-spec.md`, the master copy; the web app's spec `web-app/5Rhythms-web-app-spec.md` and its reference doc `web-app/5Rhythms-ref-web-app.md` (Part 4).
+- **The spec:** this core, `5Rhythms-app-spec.md`, the master copy; the web app's spec `web-app/5Rhythms-web-app-spec.md` and its reference doc `web-app/5Rhythms-ref-web-app.md` (Part 4); the version history, `web-app/5Rhythms-version-history.md`.
+- **Dance Cycle and Unwork Dance:** their specs, `dance-cycle/Dance-Cycle-spec.md` and `great-unwork/Great-Unwork-spec.md`, stand on their own and don't need this core.
 - **The wrap-up note**, `claude/wrap-up-<date>.md`: where the last chat stopped, and the prompt to carry on. Only the newest is kept.
 - **Your Spotify playlists:** `spotify_playlists.zip`, an Exportify export (2 Dec 2026: 68 playlists, 7,339 tracks with Spotify's figures). Replace it with a fresh export when your playlists change.
 - **The other app's spec and files:** listed in its own spec.
@@ -55,7 +56,12 @@ Each fact lives in one place; elsewhere its section is named in quotes ("Plan fi
   - **It isn't** (a dearer model than the job needs counts too, because it spends John's usage): **stop** after that line, naming the model and effort to choose and why. No reading of code or data, no tool calls, no partial work. John switches and replies **continue**; the thread then starts the job as first asked, without checking or asking again.
   - **He replies continue without switching:** do the job on the model selected, and say once what that may cost (more usage on a dearer model, more risk of a missed rule on a cheaper one).
   - Effort can't always be seen from inside the thread: name the effort to choose, and don't claim to know the one selected. A request covering two jobs takes the more demanding one's model. A wrap-up is done on whatever is selected, without a check.
-- **Read what the work needs.** This core, all of it; then the spec of the app the job concerns, all of it (`web-app/5Rhythms-web-app-spec.md`, or the other app's); then only the reference docs the job's procedure names on its **Reads** line (Part 4). A web app change reads `web-app/5Rhythms-ref-web-app.md`; the other app's changes, what its spec names. A wave playlist needs only this core, unless it draws on the other app's data (its spec's plan procedure). `project_read` returns a whole doc, so read each once per chat, and not again after your own edits or after a compaction unless the next step needs something the summary lacks. Follow the procedure the request calls for; where this doc and John's request disagree, say so and follow the request.
+- **Read what the work needs,** and no more:
+  - **A short question or a wording change:** search the project (`project_search`); read a whole doc only if the search doesn't settle it, or to edit it.
+  - **A wave playlist:** this core only, unless it draws on the other app's data (its spec's plan procedure).
+  - **A change to the web app or the other app:** this core, that app's spec, and only the reference docs the procedure names on its **Reads** line (Part 4).
+  - **A change to Dance Cycle or Unwork Dance:** that app's spec only.
+  - `project_read` returns a whole doc, so read each once per chat, and not again after your own edits or after a compaction unless the next step needs something the summary lacks. Follow the procedure the request calls for; where this doc and John's request disagree, say so and follow the request.
 - **Answer first, reasons after.** Give the file or the finding first. Say what you are sure of and what you are guessing. Ask at most one question before starting, and only if something needed is missing; a plan request is the exception ("Plan questions").
 - **Language and length.** British English; John's times are UK time (Europe/London). Results go in the conversation; before an answer over about 15,000 characters, ask whether he wants it in the conversation or as a library doc with a short summary.
 - **Removing library files.** Before telling John to remove or replace a file in the library, check that no job in John's to-do (in each app's spec), the wrap-up note or a backlog still needs it, and name what replaces it. Never ask him to remove the newest of a kind ("In the library") unless a newer one replaces it.
@@ -94,7 +100,7 @@ The project is one long conversation, so Claude.ai will compact it: earlier turn
    ```
    # Wrap-up, <d Month yyyy>
 
-   Continue from the wrap-up. Job: <the next job> (<model>, <effort>). Read `5Rhythms-app-spec.md` first, all of it, then the spec of the app the job concerns and the reference docs the job's procedure names; the core is the master copy.
+   Continue from the wrap-up. Job: <the next job> (<model>, <effort>). Read only: <the docs this job needs, by path>.
 
    ## Where things stand
    - versions of the spec, the apps and the tools; files made, by name
@@ -115,7 +121,7 @@ The project is one long conversation, so Claude.ai will compact it: earlier turn
 4. Tell John in a few lines what is done and what is pending, and give the prompt to paste into a new chat in this project, as a code block: `Continue from the wrap-up. Read claude/wrap-up-<date>.md and the spec.` (plus, after it, anything he has asked to do instead).
 
 **Starting from a wrap-up note** (a new chat, or after a compaction):
-- Read the note the prompt names, then this core, the app spec and the reference docs the job needs. The note's job and model decide the model check; where John's prompt asks for something else, his prompt wins.
+- Read the note the prompt names, then only the docs it lists ("Every thread": read what the work needs). The note's job and model decide the model check; where John's prompt asks for something else, his prompt wins.
 - Check "John's to-do" first, and ask in one question about anything the job depends on.
 - Don't trust a summary or a note for what exists: check the library (and the working folder) before redoing work or saying it was done. Resend a file if unsure it reached John.
 - After a compaction, don't repeat the model check or re-ask what John already answered; carry on from the last pending step, saying which it is.
@@ -125,10 +131,10 @@ The project is one long conversation, so Claude.ai will compact it: earlier turn
 
 - **Who:** the thread that changes an app updates the spec with it; other threads offer a change and wait for John's yes (a change he asks for outright needs no offer).
 - **Where:** each fact lives once, in the section that describes what the apps do now; elsewhere, name that section. What both apps share goes in this core (Part 1 what John reads or acts on, Part 2 the rules for every thread, Part 3 the shared procedures, Part 4 the shared reference); what one app does, in that app's spec (its Part 1 for John, its procedures, its backlog), with detail in its reference docs (a new section goes in the doc whose jobs need it, and into its spec's index). Agreed changes go in the backlog of the spec concerned: this core's for the spec itself and anything common to both apps.
-- **Version history:** one short line per version, in this core, for the spec and the web app; group old versions. The other app's history is in its own spec.
-- **Numbers:** the spec and the apps share one numbering (from v11.0, 5 Dec 2026): the web app always carries the spec's number (`APP_VERSION` in `app.js`, shown in ☰); the other app takes it only when it changes (its spec says how). Raise the number at the top of this core on every change (a doc-only change takes a point number, e.g. 7.2.1), and an app spec's or reference doc's version line when it changes (it says the version it last changed in); every change gets a line in this core's history.
-- **Saving:** the master copies are in the library: this core, `web-app/5Rhythms-web-app-spec.md` and `web-app/5Rhythms-ref-web-app.md`, and the other app's docs in its folder (its spec says where else they go). Start from a local copy and check it against the library's copy (the version line, and any change another thread made since), keeping those changes. Edit it in place (small edits, never retyping the doc), and put it back in the library as that file (`project_write` with `local_path`, to the same path).
-- **The public copy:** after saving, make the repository's `docs/` with `python3 build/public_docs.py <folder holding the core and web-app/>` in a clone of `M0JPI/dance-wave`, and push. The public copy is this core and the web app's two docs, copied as they are. Nothing about the other app goes in these three docs beyond a pointer to its spec (the build refuses a copy that names it): what it does belongs in its own spec, and its docs never go in the public copy.
+- **Version history:** one short line per version, in `web-app/5Rhythms-version-history.md`, for the spec and the web app; group old versions. The other app's history is in its own spec.
+- **Numbers:** the spec and the apps share one numbering (from v11.0, 5 Dec 2026): the web app always carries the spec's number (`APP_VERSION` in `app.js`, shown in ☰); the other app takes it only when it changes (its spec says how). Raise the number at the top of this core on every change (a doc-only change takes a point number, e.g. 7.2.1), and an app spec's or reference doc's version line when it changes (it says the version it last changed in); every change gets a line in `web-app/5Rhythms-version-history.md`.
+- **Saving:** the master copies are in the library: this core, `web-app/5Rhythms-version-history.md`, `web-app/5Rhythms-web-app-spec.md` and `web-app/5Rhythms-ref-web-app.md`, and the other app's docs in its folder (its spec says where else they go). Start from a local copy and check it against the library's copy (the version line, and any change another thread made since), keeping those changes. Edit it in place (small edits, never retyping the doc), and put it back in the library as that file (`project_write` with `local_path`, to the same path).
+- **The public copy:** after saving, make the repository's `docs/` with `python3 build/public_docs.py <folder holding the core and web-app/>` in a clone of `M0JPI/dance-wave`, and push. The public copy is this core, the version history and the web app's two docs, copied as they are. Nothing about the other app goes in these four docs beyond a pointer to its spec (the build refuses a copy that names it): what it does belongs in its own spec, and its docs never go in the public copy.
 - **Every save** also sends John each changed `.md` file itself, so he can read it rendered, then says in the conversation what changed.
 
 # Part 3 — Procedures
@@ -179,7 +185,7 @@ A playlist in the Exportify export can be planned from it alone, judged on Spoti
 
 # Part 4 — Reference
 
-The detail threads need is in the app specs' reference docs, beside this core; each procedure's **Reads** line names the ones its job needs. What changed when is in "Version history" below.
+The detail threads need is in the app specs' reference docs, beside this core; each procedure's **Reads** line names the ones its job needs. What changed when is in `web-app/5Rhythms-version-history.md`.
 
 | Doc | For | Its sections |
 |---|---|---|
@@ -257,7 +263,7 @@ Field rules:
   - Other text that looks like a number or yes/no goes in "quotes".
 - If a line can't be read, the app names it and skips that file.
 
-# Part 5 — Backlog and history
+# Part 5 — Backlog
 
 ## Backlog
 
@@ -268,56 +274,6 @@ Agreed changes to the spec itself and to both apps; each app's own are in its sp
 **Done:**
 - **K1 Split the spec** (v8.0.1, 1 Dec 2026): this core and three reference docs ("Editing this doc"); a quick job reads 61% less than the whole spec did, a planning thread 41% less.
 - **K3 Split the spec by app** (v11.3, 9 Dec 2026): the common core and the web app spec (`web-app/`), and the other app's spec in its own folder, each with its reference docs; the public copy is the core and `web-app/` only ("Editing this doc"). John's choices: the plan procedures split (the common steps in the core), two folders with the old `ref/` copies removed, and "web app" for "phone app" everywhere, history included.
+- **K4 Lighter reading** (v11.25.1, 31 Dec 2026): the reading rule goes by job ("Every thread": read what the work needs), and the version history has its own doc.
 
 Nothing common to both apps is waiting to be built.
-
-## Version history
-
-The spec and the web app; the other app's history is in its own spec. Detail lives in the section that describes what the apps do now. Doc-only changes are marked "Doc only".
-
-| Version | What changed |
-|---|---|
-| v11.25 | Web app: its own identity (`id` in the manifest), so a Chromebook no longer takes it, Dance Cycle and Unwork Dance for one app; updating and Reset clear only this app's saved copy, not theirs |
-| v11.24 | Web app: the repository is now `M0JPI/dance-wave` and the app's address https://m0jpi.github.io/dance-wave/ (John renamed it): the README, the share-link tags, the GitHub link in ☰ and these docs follow. The doc file names and the `5rw:` storage keys stay |
-| v11.23 | Web app: renamed Dance Wave (it was 5Rhythms Wave): the app's name, title, install name, descriptions, welcome, README, plan-file headers and these docs. Kept: the trademark note, the web address, the repository and doc file names, the `5rw:` storage keys. The other app keeps its name |
-| v11.22 | Web app: *Stop The Cavalry* has its Spotify link (John's) |
-| v11.21 | Web app: Christmas Wave as John's Spotify playlist now has it: *Stop The Cavalry* in second place, *O Come, O Come, Emmanuel* out |
-| v11.20 | Web app: Christmas Wave reordered to John's file (songs 1 and 2 swapped, and 6 and 7) |
-| v11.19 | Web app: Christmas Wave's songs 1 and 4 have their Spotify links (John's) |
-| v11.18 | Web app: Reset the app ↻ off the welcome again (it is in ☰) |
-| v11.17 | Web app: Reset the app ↻ on the welcome too, after Let's dance and 🎄 |
-| v11.16 | Web app: the playlist Christmas Wave, first in Playlists but shown only from 1 December to 6 January, or once the new 🎄 button on the welcome is pressed (`season: christmas` in the plan file) |
-| v11.15.1 | Doc only: the other app's spec (its backlog); the web app stays 11.15 until its next push |
-| v11.15 | Web app: the playlist Billy Elliot wave 1 renamed Electricity |
-| v11.14 | Web app: the rhythm bands under each playlist in Playlists, as in Albums |
-| v11.13 | Web app: the playlist Billy Elliot wave 1 in Playlists |
-| v11.12 | Web app: the playlist Night Waltz (*A Little Night Music*, John's Spotify playlist) in Playlists |
-| v11.11 | Web app: the Endless Waves first in Albums, then Initiation, Bones, Tribe: Tsunami and Transitions |
-| v11.10 | Web app: Bones in Albums, after Initiation, with John's rhythms (The Calling a Flowing warm-up, Dolphin Flowing, the rest in wave order) |
-| v11.9 | Web app: a thin line on the map where each song starts, on albums and playlists; with nothing chosen, the Spotify button opens Roth's *Endless Wave Vol. 1* (voice-over), not *Initiation*; pushed with the public `docs/` (19 Dec) |
-| v11.7–v11.8 | Web app number only (11.8), with the other app's builds; never pushed (the web app went from 11.6 to 11.9) |
-| v11.6.1 | Doc only: the other app's spec (its backlog); web app 11.6.1 (number only, never pushed) |
-| v11.6 | Web app number only (11.6), with the other app's build; public `docs/` rebuilt (11 Dec) |
-| v11.5 | Web app number only (11.5), with the other app's build; pushed with the public `docs/` (11 Dec) |
-| v11.4.1 | Doc only: the other app's spec (its detector work); web app 11.4.1 (number only, never pushed: it went straight to 11.5) |
-| v11.4 | Web app number only (11.4), with the other app's build; public `docs/` rebuilt (11 Dec) |
-| v11.3.4 | Doc only: planning from a playlist: a short playlist is completed (every song kept, the added share in `gaps`); a playlist link with no tracks is read from its embed page; a sung song in Stillness starts that rhythm and the wave ends on a wordless one (John's choice, 11 Dec 2026); web app 11.3.4 (number only) |
-| v11.3.3 | Web app number only, with the other app's build |
-| v11.3.2 | Doc only: this history goes back to v1.0 again (the shared lines; the other app's own are in its spec) and v11.x is condensed into groups; web app 11.3.2 (number only) |
-| v11.3.1 | Doc only: the other app's text moves out of this core and the web app's docs into its own spec, so these three docs carry no hidden markers and the public build copies them as they are; web app 11.3.1 (number only) |
-| v11.3 | Doc only: K3 Split the spec by app: this common core, the web app's spec and reference doc in `web-app/` ("Editing this doc"); the plan procedures' common steps and the plan file in this core; "phone app" becomes "web app" throughout; the public copy is the core and `web-app/`; web app 11.3 (number only) |
-| v11.1–v11.2.3 | Web app number only, with the other app's builds, except: v11.2.1 the sperm drawn as S5's option 2 (an oval head with a pale rim and a lighter cap, a long tapering tail); v11.2.3 half as many sperm (300, was 600) |
-| v11.0.60–v11.0.73 | Web app: massage's body parts are buttons; a keyboard tab order; S2 Chrome's PWA guidelines done (Lighthouse in the build, installability check, manifest screenshots and shortcuts, accessible names, 48 px targets, 4.5:1 contrast, reduced motion, an offline page, kept storage, a content-security policy); the install dialog's 16:9 screenshot; the install description, settled as "Dance the 5Rhythms wave on the wheels, timed to your music: …"; plans called playlists on screen, and the repository's `plans/` becomes `playlists/`; mark pop-ups no longer say "(not kept)" and are wide enough for one line; the zoom follows the clock to the next rhythm; purple scroll bars. Doc only: "wave plan" becomes "wave playlist" throughout |
-| v11.0.39–v11.0.59 | Web app: the map's dot glides; a finished plan or album hands over to the free wave; the wheel's sizes (the biggest fills the screen, the middle the default, full screen the large); Reset it can't be held up; Roth's (and Whitman's) lines per rhythm in Lovemaking, per step in Massage and in the Dance panel, with the Staccato and Lyrical quotes and their New Dimensions credits; the sensations zoom takes in the body ring, and the particles move round it; the app held blank on return until settled; one 14 s breath cycle; no smears at the edge; S opens Spotify; the glow behind the wheel removed |
-| v11.0.26–v11.0.38 | Web app: the Lovemaking mode note; ☰ shows the version, the trademark note and a GitHub link; the zoom follows the rhythm (buttons, the song list, marks); ▏◀ back; the Spotify ↗ button where 0 was, ⌫ held clears the marks, ▏◀ and ▶▏ always do something. Doc only: the public `docs/` trimmed; backlog S2 |
-| v11.0.2–v11.0.25 | Web app: Settings, Reset and the welcome open from the top; the smallest wheel side by side a strip; the update bar comes back for a newer build; the role icons beside each practice word; the rhythm glyphs as SVG; a tap on the sensations zooms in; Lyrical's particles and the sperm (600, two-circle heads) as designed, lovemaking's Stillness sperm pointing inward; the wheel in front of the particles; Update and Reset past GitHub's 10-minute cache; redrawing and saving by Chrome's guidance; a quicker return from the background. Doc only: backlog K3; Ancestors wave 30 and 56 revised to versions 2 and 3 |
-| v11.0–v11.0.1 | One numbering: the web app takes the spec's version (11.0; it was web 1.3.13) and shows it in ☰. Doc: one spec for both apps, the web app's detail in `web-app/5Rhythms-ref-web-app.md`, a web app change procedure, a public copy in the repository's `docs/` (`build/public_docs.py`) |
-| v10.5–v10.6.8 | The web app 1.0–1.3.13: the free-wave map, wheel sizes, landscape and wide screens, full screen; Albums (Roth's whole waves and Transitions) and a Lovemaking mode switch; installable (manifest, offline, the icon) on GitHub Pages, with the welcome ("Welcome, Faerie"); redrawn after Android drops the canvases; Open in Spotify on albums, plans and songs; GitHub Actions builds, tests and deploys it; the free wave 30 minutes; marks never saved. Doc only: no "5R · " in a new plan's `spotify_playlist` |
-| v10.0–v10.4 | Rhythm Massage and the Rhythms of Lovemaking, after *Maps to Ecstasy*, in the words of John's companion posters: plans may say `shape: massage` or `shape: lovemaking`, and from v10.1 a massage plan gives each song `steps:`; the plan check gives a massage plan's steps and a lovemaking plan's Roth's points; short screen checks only, long ones when asked |
-| v9.0–v9.1.1 | Doc only (v9.1.1): this history condensed into one line per version or group |
-| v8.0.1–v8.5.2 | Doc: K1 Split the spec into this core and reference docs, with a **Reads** line per procedure; a plan's `artist` is Spotify's first artist only (v8.1); planning threads search Spotify once per song, never several in one query (v8.1.1); the Exportify export (`spotify_playlists.zip`) gives plans their URIs and durations (v8.3); when Spotify can't find a song, the thread stops and asks John, with every missing song in one list, and his finds are for that job only (v8.5.1) |
-| v7.0–v7.9.1 | Doc: the model check (v7.0); the five-part layout and wrap-ups kept in the library (v7.2.1–v7.2.2); a doc-only change starts from John's last `.md` (v7.3); Flowing and Stillness lean away from sung tracks in planning and the plan check (v7.4–v7.5); plan questions in a pop-up with a recommended option (v7.9) |
-| v6.0–v6.2.3 | The 5Rhythms project: one conversation, threads, a shared library and memory; the backlog codes (v6.2.3) |
-| v4.0–v5.5.1 | The free wave; album waves; the spec ships with the app and is edited in place (v5.5.1) |
-| v1.0–v3.x | Wave plans in the plan file, plan feedback and the plan-and-dance loop; borrowing from the library; the plan check; everything kept as plain text |
-

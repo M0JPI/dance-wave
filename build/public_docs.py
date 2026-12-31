@@ -1,10 +1,10 @@
 """Makes docs/, the public copy of the Dance Wave spec, from its master copies (kept in John's Claude project).
 Usage: python3 build/public_docs.py <folder holding 5Rhythms-app-spec.md and web-app/>
-The public copy is the common core and the web app's two docs (K3, v11.3), copied as they are: from v11.3.1 they
+The public copy is the common core, the version history (its own doc from v11.25.1) and the web app's two docs (K3, v11.3), copied as they are: from v11.3.1 they
 hold no Windows text and no hidden markers, and the Windows app's own docs never come here. The build refuses either."""
 import os, re, shutil, sys
 SRC = sys.argv[1]; OUT = "docs"
-DOCS = ["5Rhythms-app-spec.md", "web-app/5Rhythms-web-app-spec.md", "web-app/5Rhythms-ref-web-app.md"]
+DOCS = ["5Rhythms-app-spec.md", "web-app/5Rhythms-version-history.md", "web-app/5Rhythms-web-app-spec.md", "web-app/5Rhythms-ref-web-app.md"]
 NOTE = ("> **Public copy.** The master copy of this spec is kept in John's Claude project; this copy is made by "
         "`build/public_docs.py` from the common core and the web app's docs.\n\n")
 
@@ -27,7 +27,8 @@ for d in DOCS:
     sizes.append(f"{d} {len(t)}")
 open(f"{OUT}/README.md", "w", encoding="utf-8").write(
     "# The Dance Wave spec\n\n"
-    "- [`5Rhythms-app-spec.md`](5Rhythms-app-spec.md): the core: the working rules, planning a wave playlist, the plan file, the history.\n"
+    "- [`5Rhythms-app-spec.md`](5Rhythms-app-spec.md): the core: the working rules, planning a wave playlist, the plan file.\n"
+    "- [`web-app/5Rhythms-version-history.md`](web-app/5Rhythms-version-history.md): what changed when.\n"
     "- [`web-app/5Rhythms-web-app-spec.md`](web-app/5Rhythms-web-app-spec.md): this web app: what it is and how it is changed.\n"
     "- [`web-app/5Rhythms-ref-web-app.md`](web-app/5Rhythms-ref-web-app.md): the web app in detail: the screen, modes, albums and playlists, installing, the build.\n\n"
     + NOTE.replace("> ", ""))
